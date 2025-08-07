@@ -1,0 +1,12 @@
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;!DOCTYPE html&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;html&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;head&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&nbsp; &lt;title&gt;My Test Landing Page&lt;/title&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;/head&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;body&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&nbsp; &lt;h1&gt;Welcome to My Landing Page!&lt;/h1&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&nbsp; &lt;p&gt;This is a test made for GitHub + Vercel deployment.&lt;/p&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;/body&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&lt;/html&gt;</p>
+<p style="margin-top:0pt; margin-bottom:0pt;">&nbsp;</p>
+<p style="bottom: 10px; right: 10px; position: absolute;"><a href="https://wordtohtml.net" target="_blank" style="font-size:11px; color: #d0d0d0;">Converted to HTML with WordToHTML.net</a></p>
